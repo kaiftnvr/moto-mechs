@@ -56,11 +56,11 @@ nav .btn{min-height:42px;padding:0 20px}
 }
 
 /* hero */
-.hero{min-height:100svh;padding:120px 0 80px;display:flex;align-items:center;overflow:hidden;background:#050505}.hero .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.92) 0%,rgba(0,0,0,.55) 55%,rgba(0,0,0,.25)),linear-gradient(0deg,#0a0a0a,transparent 30%)}
+.hero{min-height:100svh;padding:120px 0 80px;display:flex;align-items:center;overflow:hidden;background:#050505}.hero .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.94) 0%,rgba(0,0,0,.7) 45%,rgba(0,0,0,.2)),linear-gradient(0deg,#0a0a0a,transparent 30%)}
 
 .hero .stripe{position:absolute;right:-8%;top:0;bottom:0;width:30%;background:linear-gradient(var(--red),var(--red));transform:skewX(-14deg);opacity:.12}
 .hero .stripe.y{right:14%;width:5%;background:var(--yel);opacity:.9}
-.hero .bgp{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 50%;opacity:.55}.hero .car{position:absolute;right:-4%;bottom:6%;width:min(780px,70vw);opacity:.95}
+.hero .bgp{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 100%;opacity:.6}.hero .car{position:absolute;right:-4%;bottom:6%;width:min(780px,70vw);opacity:.95}
 .hero h1{font-size:clamp(2.8rem,9.5vw,8rem);position:relative;max-width:11ch}
 .hero h1 em{font-style:normal;color:var(--red)}
 .hero .sub{font:700 1rem/1 var(--fn);letter-spacing:.3em;text-transform:uppercase;color:var(--yel);margin:26px 0 12px;position:relative}
